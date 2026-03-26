@@ -1,0 +1,29 @@
+body{
+
+    background-color:bisque
+}
+
+div{
+    background-color: rgb(0, 255, 98);
+    BORDER: 10PX SOLID rgb(255, 179, 0);
+    padding: 10%;
+    margin-right: 20%;
+    margin-left: 20%;
+    margin-top: 20%;
+}
+.caja_listas{
+    background-color: rgb(4, 234, 157);
+    BORDER: 10px SOLID rgb(128, 0, 255);
+
+}
+.box{ 
+    background-color: rgb(0, 187, 255);
+    BORDER: 10px SOLID rgb(255, 0, 64)
+
+
+}
+
+.sun{
+    background-color: rgb(203, 24, 125);
+    BORDER: 10PX SOLID rgb(183, 255, 0)
+}
